@@ -36,7 +36,7 @@ const Home = () => {
                 <Link className='btn btn-primary ' to='/apps'>Show All</Link>
             </div>
 
-            {/* <Apps></Apps> */}
+            {/* <Apps></Apps> */}  
         </div>
     );
 };

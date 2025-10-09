@@ -1,7 +1,7 @@
 [
   {
     "image": "https://i.ibb.co.com/xqysMqBH/khan-Academi001.jpg",
-    "title": "khan academy",
+    "title": "Khan academy",
     "companyName": "Khan Academy Inc.",
     "id": 1,
     "description": "Khan Academy is a world-renowned nonprofit educational platform that provides completely free, high-quality learning resources for students, teachers, and lifelong learners. With interactive lessons, video tutorials, and personalized learning dashboards, it helps users master subjects like math, science, computer programming, history, economics, and more. The app enables students to learn at their own pace—whether it’s mastering fundamental concepts or exploring advanced topics. Teachers can use built-in tools to track student progress, assign lessons, and identify knowledge gaps. Khan Academy is trusted by millions across the globe, and its mission is to make world-class education accessible to anyone, anywhere. With offline access, practice quizzes, progress tracking, and adaptive recommendations, this app is the ultimate companion for curious minds seeking continuous growth and self-improvement.",
@@ -19,7 +19,7 @@
   },
   {
     "image": "https://i.ibb.co.com/NgS1KWFS/Fit-Track2.jpg",
-    "title": "FitTrack",
+    "title": "Fit Track",
     "companyName": "HealthCorp",
     "id": 2,
     "description": "Track your fitness goals and monitor your progress.",
@@ -37,7 +37,7 @@
   },
   {
     "image": "https://i.ibb.co.com/KpvR0hqV/Photo-Edit3.jpg",
-    "title": "PhotoEdit",
+    "title": "Photo Edit",
     "companyName": "CreativeApps",
     "id": 3,
     "description": "Edit and enhance your photos with powerful tools.",
@@ -55,7 +55,7 @@
   },
   {
     "image": "https://i.ibb.co.com/4w9Pffds/NewsNow4.png",
-    "title": "NewsNow",
+    "title": "News Now",
     "companyName": "MediaHub",
     "id": 4,
     "description": "Stay updated with the latest news from around the world.",
@@ -73,7 +73,7 @@
   },
   {
     "image": "https://i.ibb.co.com/x8wfpMR1/Game-Master5.jpg",
-    "title": "GameMaster",
+    "title": "Game Master",
     "companyName": "GameDev Studios",
     "id": 5,
     "description": "Enjoy a variety of exciting games in one app.",
@@ -91,7 +91,7 @@
   },
   {
     "image": "https://i.ibb.co.com/dsxnVTTn/Travel-Mate6.webp",
-    "title": "TravelMate",
+    "title": "Travel Mate",
     "companyName": "JourneyCo",
     "id": 6,
     "description": "Plan your trips and explore new destinations.",
@@ -110,7 +110,7 @@
   {
     "image": "https://i.ibb.co.com/HfcJJS5J/Music-Flow7.jpg",
 
-    "title": "MusicFlow",
+    "title": "Music Flow",
     "companyName": "SoundWave",
     "id": 7,
     "description": "Stream your favorite music anytime, anywhere.",
@@ -146,7 +146,7 @@
   },
   {
     "image": "https://i.ibb.co.com/ccRSGydM/Shop-Smart9.png",
-    "title": "ShopSmart",
+    "title": "Shop Smart",
     "companyName": "RetailTech",
     "id": 9,
     "description": "Find the best deals and discounts on your favorite products.",
@@ -164,7 +164,7 @@
   },
   {
     "image": "https://i.ibb.co.com/zcTr9Jb/Language-Learner10.jpg",
-    "title": "LanguageLearner",
+    "title": "Language Learner",
     "companyName": "EduTech",
     "id": 10,
     "description": "Learn new languages with interactive lessons and quizzes.",
@@ -182,7 +182,7 @@
   },
   {
     "image": "https://i.ibb.co.com/hRBV2ktP/Finance-Tracker11.jpg",
-    "title": "FinanceTracker",
+    "title": "Finance Tracker",
     "companyName": "MoneyMatters",
     "id": 11,
     "description": "Manage your finances and track your expenses.",
@@ -200,7 +200,7 @@
   },
   {
     "image": "https://i.ibb.co.com/4Rbzt3th/Recipe-Master12.jpg",
-    "title": "RecipeMaster",
+    "title": "Recipe Master",
     "companyName": "FoodieApps",
     "id": 12,
     "description": "Discover and save your favorite recipes.",
@@ -218,7 +218,7 @@
   },
   {
     "image": "https://i.ibb.co.com/gLfTPVhW/Photo-Gallery13.png",
-    "title": "PhotoGallery",
+    "title": "Photo Gallery",
     "companyName": "SnapStudio",
     "id": 13,
     "description": "Organize and view your photos in a beautiful gallery.",
@@ -236,7 +236,7 @@
   },
   {
     "image": "https://i.ibb.co.com/hRHCcDwK/Video-Editor14.jpg",
-    "title": "VideoEditor",
+    "title": "Video Editor",
     "companyName": "CreativeStudio",
     "id": 14,
     "description": "Edit your videos with professional tools and effects.",
@@ -254,7 +254,7 @@
   },
   {
     "image": "https://i.ibb.co.com/R44cd2s8/Meditate-Now15.jpg",
-    "title": "MeditateNow",
+    "title": "Meditate Now",
     "companyName": "MindfulApps",
     "id": 15,
     "description": "Guided meditations to reduce stress and improve focus.",
@@ -272,7 +272,7 @@
   },
   {
     "image": "https://i.ibb.co.com/93cnq1SB/Health-Corp16.jpg",
-    "title": "WorkoutBuddy",
+    "title": "Workout Buddy",
     "companyName": "HealthCorp",
     "id": 16,
     "description": "Personalized workout plans for all fitness levels.",
@@ -290,7 +290,7 @@
   },
   {
     "image": "https://i.ibb.co.com/Hf79PSNc/Daily-Planner17.png",
-    "title": "DailyPlanner",
+    "title": "Daily Planner",
     "companyName": "ProductivityPro",
     "id": 17,
     "description": "Plan your day effectively and stay organized.",
@@ -308,7 +308,7 @@
   },
   {
     "image": "https://i.ibb.co.com/fzPFFHJ1/Crypto-Tracker18.png",
-    "title": "CryptoTracker",
+    "title": "Crypto Tracker",
     "companyName": "FinanceTech",
     "id": 18,
     "description": "Track cryptocurrency prices and market trends in real-time.",
@@ -326,7 +326,7 @@
   },
   {
     "image": "https://i.ibb.co.com/ynQydmzV/Book-Reader19.jpg",
-    "title": "BookReader",
+    "title": "Book Reader",
     "companyName": "EduTech",
     "id": 19,
     "description": "Read and organize your eBooks with ease.",
@@ -344,7 +344,7 @@
   },
   {
     "image": "https://i.ibb.co.com/Cs91zHyq/Food-Delivery20.jpg",
-    "title": "FoodDelivery",
+    "title": "Food Delivery",
     "companyName": "QuickEats",
     "id": 20,
     "description": "Order food from your favorite restaurants and get it delivered fast.",
