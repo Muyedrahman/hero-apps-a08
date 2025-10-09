@@ -1,0 +1,32 @@
+import React from 'react';
+import downLod from '../assets/Download.png'
+import star from '../assets/Star.png'
+
+const AppCard = ({allApp}) => {
+    const{title, image, downloads, ratingAvg} = allApp;
+    return (
+        <div className="card bg-base-100 border shadow-sm hover:scale-104 transition ease-in-out">
+  <figure className='h-57 overflow-hidden'>
+    <img className=' object-cover'
+      src={image}
+      alt="Shoes" />
+  </figure>
+  <div className="card-body  text-center">
+    <h2 className="card-title justify-center">{title}</h2>
+     {/* card-actions justify-between */}
+    <div className="flex justify-center items-center gap-4">
+
+      <button className="btn ">
+        <img className='size-8' src={downLod} alt="" />
+         {downloads}</button>
+
+      <button className="btn"> 
+        <img className='size-8' src= {star} alt="" />
+        {ratingAvg}</button>
+    </div>
+  </div>
+</div>
+    );
+};
+
+export default AppCard;

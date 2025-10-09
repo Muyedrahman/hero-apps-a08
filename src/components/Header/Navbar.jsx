@@ -1,12 +1,23 @@
 import React from 'react';
 import logo from '../../assets/logo.png'
 import { IoLogoGithub } from "react-icons/io";
+import { NavLink } from 'react-router';
 
 const Navbar = () => {
     const links = <>
 
-    <li className='m-2'>Home</li>
-    <li className='m-2'>Apps</li>
+    <li className='m-2'>
+     <NavLink to='/'> Home</NavLink>
+    </li>
+
+    <li className='m-2'>
+      <NavLink to='/apps'> Apps</NavLink>
+    </li>
+
+    <li className='m-2'>
+      <NavLink to='/wishlist'> Installation</NavLink>
+                
+    </li>
     
     </>
 

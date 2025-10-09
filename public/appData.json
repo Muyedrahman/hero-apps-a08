@@ -1,0 +1,363 @@
+[
+  {
+    "image": "https://i.ibb.co.com/xqysMqBH/khan-Academi001.jpg",
+    "title": "khan academy",
+    "companyName": "Khan Academy Inc.",
+    "id": 1,
+    "description": "Khan Academy is a world-renowned nonprofit educational platform that provides completely free, high-quality learning resources for students, teachers, and lifelong learners. With interactive lessons, video tutorials, and personalized learning dashboards, it helps users master subjects like math, science, computer programming, history, economics, and more. The app enables students to learn at their own pace—whether it’s mastering fundamental concepts or exploring advanced topics. Teachers can use built-in tools to track student progress, assign lessons, and identify knowledge gaps. Khan Academy is trusted by millions across the globe, and its mission is to make world-class education accessible to anyone, anywhere. With offline access, practice quizzes, progress tracking, and adaptive recommendations, this app is the ultimate companion for curious minds seeking continuous growth and self-improvement.",
+    "size": 42,
+    "reviews": 2800000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 550 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/NgS1KWFS/Fit-Track2.jpg",
+    "title": "FitTrack",
+    "companyName": "HealthCorp",
+    "id": 2,
+    "description": "Track your fitness goals and monitor your progress.",
+    "size": 30,
+    "reviews": 1200,
+    "ratingAvg": 4.3,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 420 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/KpvR0hqV/Photo-Edit3.jpg",
+    "title": "PhotoEdit",
+    "companyName": "CreativeApps",
+    "id": 3,
+    "description": "Edit and enhance your photos with powerful tools.",
+    "size": 50,
+    "reviews": 2000,
+    "ratingAvg": 4.7,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 990 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/4w9Pffds/NewsNow4.png",
+    "title": "NewsNow",
+    "companyName": "MediaHub",
+    "id": 4,
+    "description": "Stay updated with the latest news from around the world.",
+    "size": 20,
+    "reviews": 800,
+    "ratingAvg": 4.0,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 340 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/x8wfpMR1/Game-Master5.jpg",
+    "title": "GameMaster",
+    "companyName": "GameDev Studios",
+    "id": 5,
+    "description": "Enjoy a variety of exciting games in one app.",
+    "size": 100,
+    "reviews": 5000,
+    "ratingAvg": 4.6,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 3100 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/dsxnVTTn/Travel-Mate6.webp",
+    "title": "TravelMate",
+    "companyName": "JourneyCo",
+    "id": 6,
+    "description": "Plan your trips and explore new destinations.",
+    "size": 40,
+    "reviews": 1500,
+    "ratingAvg": 4.2,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/HfcJJS5J/Music-Flow7.jpg",
+
+    "title": "MusicFlow",
+    "companyName": "SoundWave",
+    "id": 7,
+    "description": "Stream your favorite music anytime, anywhere.",
+    "size": 60,
+    "reviews": 3000,
+    "ratingAvg": 4.8,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 2560 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/nNYfd5St/Google-Gemini8.jpg",
+    "title": "Google Gemini",
+    "companyName": "Google LLC",
+    "id": 8,
+    "description": "Supercharge your creativity and productivity with Gemini, your AI assistant from Google. Gemini gives you direct access to Google's best family of AI models on your phone.",
+    "size": 35,
+    "reviews": 1100,
+    "ratingAvg": 4.4,
+    "downloads": 700000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 460 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/ccRSGydM/Shop-Smart9.png",
+    "title": "ShopSmart",
+    "companyName": "RetailTech",
+    "id": 9,
+    "description": "Find the best deals and discounts on your favorite products.",
+    "size": 45,
+    "reviews": 1800,
+    "ratingAvg": 4.1,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 610 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zcTr9Jb/Language-Learner10.jpg",
+    "title": "LanguageLearner",
+    "companyName": "EduTech",
+    "id": 10,
+    "description": "Learn new languages with interactive lessons and quizzes.",
+    "size": 55,
+    "reviews": 2200,
+    "ratingAvg": 4.9,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 40 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 1730 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/hRBV2ktP/Finance-Tracker11.jpg",
+    "title": "FinanceTracker",
+    "companyName": "MoneyMatters",
+    "id": 11,
+    "description": "Manage your finances and track your expenses.",
+    "size": 30,
+    "reviews": 1300,
+    "ratingAvg": 4.3,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 520 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/4Rbzt3th/Recipe-Master12.jpg",
+    "title": "RecipeMaster",
+    "companyName": "FoodieApps",
+    "id": 12,
+    "description": "Discover and save your favorite recipes.",
+    "size": 50,
+    "reviews": 1700,
+    "ratingAvg": 4.6,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 790 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/gLfTPVhW/Photo-Gallery13.png",
+    "title": "PhotoGallery",
+    "companyName": "SnapStudio",
+    "id": 13,
+    "description": "Organize and view your photos in a beautiful gallery.",
+    "size": 40,
+    "reviews": 1400,
+    "ratingAvg": 4.4,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/hRHCcDwK/Video-Editor14.jpg",
+    "title": "VideoEditor",
+    "companyName": "CreativeStudio",
+    "id": 14,
+    "description": "Edit your videos with professional tools and effects.",
+    "size": 70,
+    "reviews": 2000,
+    "ratingAvg": 4.7,
+    "downloads": 1300000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 990 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/R44cd2s8/Meditate-Now15.jpg",
+    "title": "MeditateNow",
+    "companyName": "MindfulApps",
+    "id": 15,
+    "description": "Guided meditations to reduce stress and improve focus.",
+    "size": 25,
+    "reviews": 900,
+    "ratingAvg": 4.5,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 460 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/93cnq1SB/Health-Corp16.jpg",
+    "title": "WorkoutBuddy",
+    "companyName": "HealthCorp",
+    "id": 16,
+    "description": "Personalized workout plans for all fitness levels.",
+    "size": 45,
+    "reviews": 1400,
+    "ratingAvg": 4.6,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 660 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Hf79PSNc/Daily-Planner17.png",
+    "title": "DailyPlanner",
+    "companyName": "ProductivityPro",
+    "id": 17,
+    "description": "Plan your day effectively and stay organized.",
+    "size": 30,
+    "reviews": 1200,
+    "ratingAvg": 4.3,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 580 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/fzPFFHJ1/Crypto-Tracker18.png",
+    "title": "CryptoTracker",
+    "companyName": "FinanceTech",
+    "id": 18,
+    "description": "Track cryptocurrency prices and market trends in real-time.",
+    "size": 35,
+    "reviews": 1600,
+    "ratingAvg": 4.4,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 820 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/ynQydmzV/Book-Reader19.jpg",
+    "title": "BookReader",
+    "companyName": "EduTech",
+    "id": 19,
+    "description": "Read and organize your eBooks with ease.",
+    "size": 40,
+    "reviews": 1500,
+    "ratingAvg": 4.5,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 760 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Cs91zHyq/Food-Delivery20.jpg",
+    "title": "FoodDelivery",
+    "companyName": "QuickEats",
+    "id": 20,
+    "description": "Order food from your favorite restaurants and get it delivered fast.",
+    "size": 50,
+    "reviews": 2000,
+    "ratingAvg": 4.6,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1120 }
+    ]
+  }
+]
