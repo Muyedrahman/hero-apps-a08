@@ -1,10 +1,13 @@
 import React from 'react';
 import downLod from '../assets/Download.png'
 import star from '../assets/Star.png'
+import { Link } from 'react-router';
 
 const AppCard = ({allApp}) => {
-    const{title, image, downloads, ratingAvg} = allApp;
+    const{title, image, downloads, ratingAvg, id} = allApp;
     return (
+      <Link to={`/app/${id}`}>
+
         <div className="card bg-base-100 border shadow-sm hover:scale-104 transition ease-in-out">
   <figure className='h-57 overflow-hidden'>
     <img className=' object-cover'
@@ -19,13 +22,19 @@ const AppCard = ({allApp}) => {
       <button className="btn ">
         <img className='size-8' src={downLod} alt="" />
          {downloads}</button>
-
-      <button className="btn"> 
+         <button className="btn"> 
         <img className='size-8' src= {star} alt="" />
         {ratingAvg}</button>
+ 
+
+  
+      
+     
     </div>
   </div>
 </div>
+
+</Link>
     );
 };
 

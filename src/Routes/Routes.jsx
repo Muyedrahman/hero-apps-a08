@@ -6,6 +6,7 @@ import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import Home from '../pages/Home/Home';
 import Apps from '../pages/Apps/Apps'; 
 import Wishlist from '../pages/Wishlist';
+import AppDetails from '../pages/AppDetails';
 // import { RouterProvider } from "react-router/dom";
 
 
@@ -19,7 +20,7 @@ const router = createBrowserRouter([
         {
             index: true,
             Component: Home,
-            loader: () => fetch('./appData.json')
+            // loader: () => fetch('./appData.json')
       
         },
         {
@@ -31,6 +32,10 @@ const router = createBrowserRouter([
           element: <Wishlist/>,
 
         },
+        {
+          path: '/app/:id',
+          element: <AppDetails/>,
+        }
     ],
   },
   

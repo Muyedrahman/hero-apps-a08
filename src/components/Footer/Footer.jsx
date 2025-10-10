@@ -3,7 +3,7 @@ import logos from '../../assets/logo.png'
 
 const Footer = () => {
     return (
-       <footer className="footer text-neutral-content bg-[#001931] flex justify-between p-40">
+       <footer className=" footer text-neutral-content bg-[#001931] flex justify-between p-40">
         {/*bg-neutral sm:footer-horizontal text-neutral-content */}
         
   <aside className='flex items-center text-center gap-5'>
@@ -51,7 +51,12 @@ const Footer = () => {
       </a>
     </div>
   </nav>
+  <div className='border-t border-gray-400 pt-3 mt-3'>
+    <h5>Copyright © 2025 - All right reserved</h5>
+
+  </div>
 </footer>
+
 
     );
 };
