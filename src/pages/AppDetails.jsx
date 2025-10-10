@@ -7,17 +7,33 @@ import like from '../assets/like.png'
 
 const AppDetails = () => {
     const {id} = useParams();
-    const {apps, loading, error} = useApps();
-    console.log(apps)
+    const {apps, loading} = useApps();
+    
     const app = apps.find(a => String(a.id) === id)
-    console.log(app)
-     
+    
+    //  , description
     if (loading) return <p>Loading.....</p>
-      const {title, image, description, companyName, downloads, ratingAvg, reviews} = app
+      const {title, image, companyName, downloads, ratingAvg, reviews} = app || {}
+// handleAddToWishList 
+    const handleAddToWishList = () => {
+        const existingList = JSON.parse(localStorage.getItem('wishlist'))
+    let updatedList = []
+    if (existingList) {
+        const isDuplicate = existingList.some(a => a.id === app.id)
+        if (isDuplicate) return alert(`Yahoo !! Sm "${app.title}" instal`)
+        updatedList = [...existingList, app]
+    }
+    else {
+        updatedList.push(app)
+    }
+
+        localStorage.setItem('wishlist', JSON.stringify(updatedList))
+    }
 
     return (
+       
 
-        <div className='flex border rounded-2xl shadow-md bg-base-100 overflow-hidden'>
+        <div className='flex shadow-md bg-base-100 overflow-hidden'>
 
            <figure className='w-1/3 h-64'>
             <img
@@ -54,7 +70,8 @@ const AppDetails = () => {
  
                 </div>
                <div className='flex'>
-                 <button className='btn my-5 bg-green-400 text-white'>Install Now (291 MB)</button>
+
+                 <button onClick={handleAddToWishList} className='btn my-5 bg-green-400 text-white'>Install Now (291 MB)</button>
                </div>
             </div>
 
