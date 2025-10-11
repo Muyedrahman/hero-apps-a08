@@ -54,14 +54,21 @@ const Wishlist = () => {
 
     return (
         <div className='space-y-6'>
-            {/*  */}
+           
+
+             <div className='text-center p-8 flex flex-col items-center justify-center'>
+            <h1 className='font-bold text-[48px]'>Your Installed Apps</h1>
+                <p className='mt-4 text-gray-500 text-lg'>Explore All Trending Apps on the Market developed by us</p>
+            </div>
+
+
             <div className='py-5 flex  items-center justify-between'>
                         <h1 className='font-semibold text-[24px]'><span>({sortedItem.length})</span> App Found</h1>
-                        {/* Search input */}
+                       
                            
               
                          
-                  {/* <button>Sort</button> */}
+                  
                  <label className='form-control w-full max-w-xs'>
 
                      <select value={sortOrder} className='select select-bordered'
@@ -98,8 +105,8 @@ const Wishlist = () => {
                     
                      <h2 className=''>{a.downloads}</h2>
                  </div>
-                 <div className='text-amber-600'>
-                     <img className='size-5 bg-amber-500' src={star} alt="" />
+                 <div className=' bg-[#FFF0E1]'>
+                     <img className='size-5' src={star} alt="" />
                     
                      <h2 className=''>{a.ratingAvg}</h2>
                  </div>
@@ -125,7 +132,8 @@ const Wishlist = () => {
 
      </div>
 
-            
+
+         
 
 {/* parent d */}
         </div>

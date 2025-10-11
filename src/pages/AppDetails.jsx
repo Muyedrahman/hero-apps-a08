@@ -4,6 +4,8 @@ import useApps from '../hooks/useApps';
 import downLod from '../assets/Download.png'
 import star from '../assets/Star.png'
 import like from '../assets/like.png'
+import BarChart from '../components/BarChart';
+
 
 const AppDetails = () => {
     const {id} = useParams();
@@ -13,7 +15,7 @@ const AppDetails = () => {
     
     //  , description
     if (loading) return <p>Loading.....</p>
-      const {title, image, companyName, downloads, ratingAvg, reviews} = app || {}
+      const {title, image, ratings, companyName, description, downloads, ratingAvg, reviews} = app || {}
 // handleAddToWishList 
     const handleAddToWishList = () => {
         const existingList = JSON.parse(localStorage.getItem('wishlist'))
@@ -32,8 +34,11 @@ const AppDetails = () => {
 
     return (
        
+ <div>
 
-        <div className='flex shadow-md bg-base-100 overflow-hidden'>
+
+ <div className='flex shadow-md bg-base-100 overflow-hidden'>
+           
 
            <figure className='w-1/3 h-64'>
             <img
@@ -75,13 +80,30 @@ const AppDetails = () => {
                </div>
             </div>
 
-            {/* <div className='border-2'>
-                {description}
-            </div> */}
+        
+               
+               
+            
+
+            
         </div>
 
+        {/* chart */}
+        <BarChart ratings={ratings}/>
 
-// Descripti
+
+{/* Descriptione section */}
+      <section className="pb-10 p-9 mt-6 shadow-md bg-base-100 overflow-hidden">
+        <h4 className="heading-4 mb-4">Description</h4>
+        <p>{description}</p>
+      </section>
+
+ </div>
+
+       
+
+
+
 
 
 

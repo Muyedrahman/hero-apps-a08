@@ -8,7 +8,7 @@ const AppCard = ({allApp}) => {
     return (
       <Link to={`/app/${id}`}>
 
-        <div className="card bg-base-100 border shadow-sm hover:scale-104 transition ease-in-out">
+        <div className="card bg-base-100 p-4 shadow-sm hover:scale-104 transition ease-in-out">
   <figure className='h-57 overflow-hidden'>
     <img className=' object-cover'
       src={image}
@@ -19,11 +19,11 @@ const AppCard = ({allApp}) => {
      {/* card-actions justify-between */}
     <div className="flex justify-center items-center gap-4">
 
-      <button className="btn ">
-        <img className='size-8' src={downLod} alt="" />
+      <button className="btn bg-[#F1F5E8]">
+        <img className='size-5' src={downLod} alt="" />
          {downloads}</button>
-         <button className="btn"> 
-        <img className='size-8' src= {star} alt="" />
+         <button className="btn bg-[#FFF0E1]"> 
+        <img className='size-5' src= {star} alt="" />
         {ratingAvg}</button>
  
 
