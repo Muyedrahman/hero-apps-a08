@@ -11,7 +11,7 @@ import Footer from './Footer/Footer';
 
 const errorApps = () => {
 
-    return ( 
+    return (  
 
 
        <>
@@ -27,7 +27,7 @@ const errorApps = () => {
         </figure>
          <div>
             <h2>
-                The App you are requesting is not found on our system.  please try another apps
+                The App you are requesting is not found on our system. Please try another apps
             </h2>
          </div>
         

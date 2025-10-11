@@ -13,6 +13,10 @@ const Wishlist = () => {
         if (savedList) setWishlist(savedList)
     }, [])
 
+    if(!wishlist.length) return<p>no data available</p>
+
+
+
 
 
     const sortedItem = ( () => {

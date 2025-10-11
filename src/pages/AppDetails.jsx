@@ -6,8 +6,12 @@ import star from '../assets/Star.png'
 import like from '../assets/like.png'
 import BarChart from '../components/BarChart';
 
+  import { ToastContainer, toast } from 'react-toastify';
+
 
 const AppDetails = () => {
+
+
     const {id} = useParams();
     const {apps, loading} = useApps();
     
@@ -18,6 +22,7 @@ const AppDetails = () => {
       const {title, image, ratings, companyName, description, downloads, ratingAvg, reviews} = app || {}
 // handleAddToWishList 
     const handleAddToWishList = () => {
+
         const existingList = JSON.parse(localStorage.getItem('wishlist'))
     let updatedList = []
     if (existingList) {
@@ -28,7 +33,7 @@ const AppDetails = () => {
     else {
         updatedList.push(app)
     }
-
+toast("Wow so easy!")
         localStorage.setItem('wishlist', JSON.stringify(updatedList))
     }
 
@@ -75,6 +80,7 @@ const AppDetails = () => {
  
                 </div>
                <div className='flex'>
+                <ToastContainer />
 
                  <button onClick={handleAddToWishList} className='btn my-5 bg-green-400 text-white'>Install Now (291 MB)</button>
                </div>

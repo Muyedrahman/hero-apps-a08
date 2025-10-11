@@ -15,6 +15,7 @@ const Footer = () => {
   </aside>
   <nav>
     <h6 className="footer-title">Social</h6>
+    <p>Coll :_ 01712984222</p>
     <div className="grid grid-flow-col gap-4">
       <a>
         <svg
@@ -51,10 +52,14 @@ const Footer = () => {
       </a>
     </div>
   </nav>
-  <div className='border-t border-gray-400 pt-3 mt-3'>
-    <h5>Copyright © 2025 - All right reserved</h5>
+ 
+  <aside>
 
-  </div>
+     <p>
+          Copyright © - All right reserved
+     </p>
+
+      </aside>
 </footer>
 
 
